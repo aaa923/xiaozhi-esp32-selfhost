@@ -1,21 +1,74 @@
-MIT License
+署名-非商业性使用-相同方式共享 4.0
+Attribution-NonCommercial-ShareAlike 4.0
+（基于 CC BY-NC-SA 4.0 定制，适用于本项目文档与代码）
 
-Copyright (c) 2026
+版权所有 (c) 2026 aaa923
+项目地址：https://github.com/aaa923/xiaozhi-esp32-selfhost
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+────────────────────────────────────────
+一、你可以自由地
+────────────────────────────────────────
+1. 复制、分发本项目的全部或部分内容；
+2. 修改、演绎，并基于本项目创作衍生作品；
+3. 用于非商业目的，包括个人学习、教学、技术研究与交流分享。
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+────────────────────────────────────────
+二、你必须遵守
+────────────────────────────────────────
+1. 署名。转载、引用、分发本项目（含截图、代码片段、文档段落）时，
+   必须清晰注明原作者「aaa923」，并附上本项目地址：
+   https://github.com/aaa923/xiaozhi-esp32-selfhost
+2. 保留声明。不得删除或修改本许可文件，以及源码、文档中的版权声明。
+3. 相同方式共享。基于本项目修改或演绎产生的作品，必须以与本许可
+   一致的条款发布，不得改为更宽松的许可。
+4. 标注改动。若你修改过内容，应注明「基于 aaa923 的
+   xiaozhi-esp32-selfhost 修改」。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+────────────────────────────────────────
+三、禁止事项
+────────────────────────────────────────
+1. 禁止任何形式的商业使用，包括但不限于：
+   - 销售本项目或其衍生作品、镜像、打包版本；
+   - 用于付费课程、付费社群、付费咨询、付费文档；
+   - 集成进商业产品或对外收费的服务；
+   - 以本项目为基础提供收费的部署、代做、运维、技术支持；
+   - 用于以广告、带货等方式变现的内容。
+2. 禁止移除、遮挡或篡改作者署名与项目地址。
+3. 禁止将本项目整体或实质部分，作为他人作品申请知识产权登记。
+
+────────────────────────────────────────
+四、商业授权
+────────────────────────────────────────
+如需商业使用，须事先取得作者的书面授权。
+联系方式：GitHub @aaa923
+
+────────────────────────────────────────
+五、免责声明
+────────────────────────────────────────
+本项目按「现状」提供，不附带任何明示或默示的担保，包括但不限于
+适销性、特定用途适用性与不侵权担保。因使用本项目产生的任何直接或
+间接损失，作者不承担责任。部署涉及第三方组件（xiaozhi-esp32-server、
+Docker、Cloudflare 等），请自行遵守其各自的许可条款。
+
+────────────────────────────────────────
+English Summary
+────────────────────────────────────────
+Copyright (c) 2026 aaa923
+https://github.com/aaa923/xiaozhi-esp32-selfhost
+
+You are free to copy, modify and redistribute this project for
+NON-COMMERCIAL purposes only, provided that you:
+  (1) credit the original author "aaa923" with a link to this repository;
+  (2) keep this license and all copyright notices intact;
+  (3) release any derivative work under the same terms;
+  (4) state clearly if changes were made.
+
+COMMERCIAL USE OF ANY KIND IS PROHIBITED without prior written
+permission from the author. For commercial licensing, contact @aaa923
+on GitHub.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE.
