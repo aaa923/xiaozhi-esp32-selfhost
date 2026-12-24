@@ -8,7 +8,7 @@
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20%2B%20WSL2-0078D6?logo=windows&logoColor=white)](docs/manual-win10.md)
 
 > [!IMPORTANT]
-> **本项目为原创作品。转载、引用、二次发布请署名作者 aaa923 并附仓库地址；禁止任何形式的商业使用。** 完整条款见 [LICENSE](LICENSE)。
+> **本项目源码公开、非商业使用**（不是标准意义上的开源——商业使用受限）。原创作品，转载、引用、二次发布请署名作者 aaa923 并附仓库地址；禁止任何形式的商业使用。完整条款见 [LICENSE](LICENSE)。
 
 > 本地跑服务端，固定问答表优先、免费大模型兜底；数据不出自己的机器。
 
