@@ -1,5 +1,14 @@
 # ESP32 语音助手 · 自建服务端方案
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers-F38020?logo=cloudflare&logoColor=white)](https://workers.cloudflare.com/)
+[![ESP32-S3](https://img.shields.io/badge/ESP32--S3-N16R8-E7352C?logo=espressif&logoColor=white)](https://www.espressif.com/)
+[![Docker](https://img.shields.io/badge/Docker-24%2B-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20%2B%20WSL2-0078D6?logo=windows&logoColor=white)](docs/manual-win10.md)
+
+> 本地跑服务端，固定问答表优先、免费大模型兜底；数据不出自己的机器。
+
 一套面向 ESP32-S3 的可自托管语音助手方案：本地跑服务端，用一张**固定问答表**回答常见问题，没命中再走**免费大模型**兜底。不依赖厂商云，数据不出自己的机器。
 
 包含三部分：
