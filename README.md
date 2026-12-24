@@ -1,6 +1,6 @@
 # ESP32 语音助手 · 自建服务端方案
 
-[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers-F38020?logo=cloudflare&logoColor=white)](https://workers.cloudflare.com/)
 [![ESP32-S3](https://img.shields.io/badge/ESP32--S3-N16R8-E7352C?logo=espressif&logoColor=white)](https://www.espressif.com/)
@@ -8,7 +8,7 @@
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20%2B%20WSL2-0078D6?logo=windows&logoColor=white)](docs/manual-win10.md)
 
 > [!IMPORTANT]
-> **本项目源码公开、非商业使用**（不是标准意义上的开源——商业使用受限）。原创作品，转载、引用、二次发布请署名作者 aaa923 并附仓库地址；禁止任何形式的商业使用。完整条款见 [LICENSE](LICENSE)。
+> **MIT 许可，可自由使用（含商业用途），但请保留作者署名与许可声明。** 软件按「现状」提供，不附带任何担保；使用本项目的风险与后果由使用者自行承担，作者不提供商业技术支持。
 
 > 本地跑服务端，固定问答表优先、免费大模型兜底；数据不出自己的机器。
 
@@ -126,12 +126,13 @@ docker load -i xiaozhi-server.tar
 
 ## 许可
 
-本项目采用 **CC BY-NC-SA 4.0**（署名—非商业性使用—相同方式共享），文档与代码均适用。
+MIT License，Copyright (c) 2026 aaa923。
 
-- **署名**：转载、引用、分发本项目任何部分（含代码片段、文档段落、截图、架构图）时，须注明作者 **aaa923** 并附仓库地址
-- **禁止商用**：不得用于售卖、付费课程与社群、商业产品集成、收费代做/部署/运维、广告变现内容等
-- **相同方式共享**：修改后的衍生作品须以相同条款发布，并注明「基于 aaa923 的 xiaozhi-esp32-selfhost 修改」
+- **可自由使用**：复制、修改、分发、商用都可以，无需事先取得授权
+- **须保留声明**：分发时须保留版权声明与本许可声明，不得删除署名
+- **免责**：软件按「现状」提供，不附带任何明示或默示担保（适销性、特定用途适用性、不侵权均不作保证）。因使用本项目产生的任何直接或间接损失，作者不承担责任
+- **无技术支持义务**：不提供商业技术支持；部署问题欢迎提 Issue，但不承诺响应时效
 
-商业使用请联系 GitHub [@aaa923](https://github.com/aaa923) 取得书面授权。
+> 若你打算把本项目用于商业产品或对外服务，请自行评估合规、安全与数据隐私风险，并遵守所依赖的第三方组件（xiaozhi-esp32-server、Docker、Cloudflare、各家模型 API）各自的许可与服务条款。
 
-Copyright (c) 2026 aaa923. 完整条款见 [LICENSE](LICENSE)。
+完整条款见 [LICENSE](LICENSE)。
