@@ -1,0 +1,35 @@
+name = "xiaozhi-qa"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Cloudflare 账号 ID，控制台右侧可以看到
+account_id = "<YOUR_ACCOUNT_ID>"
+
+# workers.dev 在国内被 DNS 污染，日常用自定义域名；workers.dev 留着当备用
+workers_dev = true
+preview_urls = false
+
+# 顶层 routes 必须写在所有 [table] 之前，否则会被当成某个表里的键
+routes = [
+  { pattern = "qa.example.com", custom_domain = true }
+]
+
+# KV 命名空间（已创建）
+[[kv_namespaces]]
+binding = "QA"
+id = "<YOUR_KV_NAMESPACE_ID>"
+
+[vars]
+# 兜底用的免费大模型（OpenAI 兼容）。未配置 UPSTREAM_KEY 时，未命中的问题只回一句提示。
+UPSTREAM_BASE = "https://open.bigmodel.cn/api/paas/v4"
+# 智谱当前免费的文本模型（glm-4-flash 已不在免费清单）
+UPSTREAM_MODEL = "glm-4.7-flash"
+# 关掉思考：这类模型默认把 token 全花在 reasoning 上，content 会是空的
+UPSTREAM_THINKING = "disabled"
+# 相似度阈值，0~1，越大越严格
+FUZZY = "0.55"
+# 流式输出每块字数
+CHUNK = "12"
+
+[observability]
+enabled = true

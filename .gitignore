@@ -1,0 +1,25 @@
+# 依赖
+node_modules/
+
+# Wrangler 本地状态与构建产物
+.wrangler/
+dist/
+
+# 真实密钥，绝不提交
+.dev.vars
+.env
+*.local
+
+# 日志
+*.log
+*.err
+
+# 大文件与安装包
+*.tar
+*.tar.gz
+*.msixbundle
+installer/
+
+# 系统
+.DS_Store
+Thumbs.db
